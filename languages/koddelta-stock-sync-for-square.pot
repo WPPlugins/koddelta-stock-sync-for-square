@@ -1,0 +1,666 @@
+# Copyright (C) 2026 Artiwire
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Koddelta Stock Sync for Square 0.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/koddelta-stock-sync-for-square\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-13T00:00:00+00:00\n"
+"X-Domain: koddelta-stock-sync-for-square\n"
+
+#: koddelta-stock-sync-for-square.php:151
+msgid "Koddelta Stock Sync for Square requires WooCommerce to be active."
+msgstr ""
+
+#: includes/class-ssfs-sync.php:84
+msgid "A sync is already running."
+msgstr ""
+
+#: includes/class-ssfs-sync.php:87 includes/class-ssfs-api.php:122
+msgid "No Square access token is set."
+msgstr ""
+
+#: includes/class-ssfs-admin-ui.php:127
+msgid "Getting started"
+msgstr ""
+
+#: includes/class-ssfs-admin-ui.php:128
+msgid "Settings"
+msgstr ""
+
+#: includes/class-ssfs-admin-ui.php:129 includes/class-ssfs-health.php:40
+#: includes/class-ssfs-health.php:41
+msgid "Sync health"
+msgstr ""
+
+#: includes/class-ssfs-admin-ui.php:132
+msgid "Koddelta Stock Sync for Square"
+msgstr ""
+
+#: includes/class-ssfs-admin-ui.php:133
+msgid "Keep your Square stock and your WooCommerce stock the same, automatically."
+msgstr ""
+
+#: includes/class-ssfs-admin-ui.php:135 includes/class-ssfs-guide.php:122
+msgid "Pro"
+msgstr ""
+
+#: includes/class-ssfs-admin-ui.php:135 includes/class-ssfs-guide.php:122
+msgid "Free"
+msgstr ""
+
+#: includes/class-ssfs-api.php:197
+msgid "Square rejected the access token. Check that it is the right token for the selected environment."
+msgstr ""
+
+#: includes/class-ssfs-api.php:202
+msgid "Square rate limit reached. Try again shortly."
+msgstr ""
+
+#: includes/class-ssfs-api.php:222
+msgid "Square returned a response that is not valid JSON."
+msgstr ""
+
+#: includes/class-ssfs-guide.php:46
+msgid "Koddelta Stock Sync for Square connects your Square account to WooCommerce. It matches products by SKU, copies stock levels from Square into WooCommerce, and keeps them up to date, so a sale in your shop or at your counter shows up everywhere."
+msgstr ""
+
+#: includes/class-ssfs-guide.php:47
+msgid "What it does"
+msgstr ""
+
+#: includes/class-ssfs-guide.php:57
+msgid "Shop and store, one stock"
+msgstr ""
+
+#: includes/class-ssfs-guide.php:57
+msgid "Run a physical store on Square POS and a WooCommerce web shop? Keep one stock count for both."
+msgstr ""
+
+#: includes/class-ssfs-guide.php:58
+msgid "No double selling"
+msgstr ""
+
+#: includes/class-ssfs-guide.php:58
+msgid "When the last item sells at the counter, it sells out on your website too."
+msgstr ""
+
+#: includes/class-ssfs-guide.php:59
+msgid "Move your catalog over"
+msgstr ""
+
+#: includes/class-ssfs-guide.php:59
+msgid "Create WooCommerce products, with their variations, from your Square catalog."
+msgstr ""
+
+#: includes/class-ssfs-guide.php:65
+msgid "Who it's for"
+msgstr ""
+
+#: includes/class-ssfs-guide.php:75 includes/class-ssfs-settings.php:297
+msgid "Done"
+msgstr ""
+
+#: includes/class-ssfs-guide.php:76 includes/class-ssfs-settings.php:297
+msgid "To do"
+msgstr ""
+
+#: includes/class-ssfs-guide.php:78
+msgid "Open the Square Developer Console and create an application."
+msgstr ""
+
+#: includes/class-ssfs-guide.php:78 includes/class-ssfs-guide.php:79
+msgid "Open Developer Console"
+msgstr ""
+
+#: includes/class-ssfs-guide.php:79
+msgid "Under Credentials, copy the Production access token. To try it out first, use the Sandbox tab instead."
+msgstr ""
+
+#: includes/class-ssfs-guide.php:80
+msgid "Paste it on the Settings tab and save, click Test connection and choose your location, then run Sync now."
+msgstr ""
+
+#: includes/class-ssfs-guide.php:80 includes/class-ssfs-health.php:187
+msgid "Sync now"
+msgstr ""
+
+#: includes/class-ssfs-guide.php:82
+msgid "Go to Settings"
+msgstr ""
+
+#: includes/class-ssfs-guide.php:83
+msgid "Match by SKU: give each WooCommerce product the same SKU you use in Square."
+msgstr ""
+
+#: includes/class-ssfs-guide.php:84
+msgid "Set it up in 3 steps"
+msgstr ""
+
+#: includes/class-ssfs-guide.php:94
+msgid "How often does it sync?"
+msgstr ""
+
+#: includes/class-ssfs-guide.php:94
+msgid "The plugin syncs on a regular schedule. With Pro, changes in Square arrive instantly."
+msgstr ""
+
+#: includes/class-ssfs-guide.php:95
+msgid "Which products are matched?"
+msgstr ""
+
+#: includes/class-ssfs-guide.php:95
+msgid "Products are matched by SKU. If no product has the same SKU, one is created or skipped depending on your Create missing products setting. Conflicts are listed on the Sync health page."
+msgstr ""
+
+#: includes/class-ssfs-guide.php:96
+msgid "Does it change my Square data?"
+msgstr ""
+
+#: includes/class-ssfs-guide.php:96
+msgid "Not in Free: it only reads from Square. Pro can optionally write WooCommerce stock back to Square."
+msgstr ""
+
+#: includes/class-ssfs-guide.php:97
+msgid "Is my token safe?"
+msgstr ""
+
+#: includes/class-ssfs-guide.php:97
+msgid "The token is stored only in this site's database and sent to Square over HTTPS. It is never sent anywhere else."
+msgstr ""
+
+#: includes/class-ssfs-guide.php:103
+msgid "Common questions"
+msgstr ""
+
+#: includes/class-ssfs-guide.php:115
+msgid "Square to WooCommerce stock sync"
+msgstr ""
+
+#: includes/class-ssfs-guide.php:116
+msgid "Create missing products & variations"
+msgstr ""
+
+#: includes/class-ssfs-guide.php:117
+msgid "Sync health page & log"
+msgstr ""
+
+#: includes/class-ssfs-guide.php:118
+msgid "Instant sync (webhooks)"
+msgstr ""
+
+#: includes/class-ssfs-guide.php:119 includes/class-ssfs-settings.php:311
+msgid "WooCommerce to Square stock push"
+msgstr ""
+
+#: includes/class-ssfs-guide.php:120 includes/class-ssfs-settings.php:310
+msgid "Email alerts on failures and SKU conflicts"
+msgstr ""
+
+#: includes/class-ssfs-guide.php:122
+msgid "Feature"
+msgstr ""
+
+#: includes/class-ssfs-guide.php:128
+msgid "You are on Pro. Thank you."
+msgstr ""
+
+#: includes/class-ssfs-guide.php:130 includes/class-ssfs-settings.php:312
+msgid "Upgrade to Pro"
+msgstr ""
+
+#: includes/class-ssfs-guide.php:132
+msgid "Free vs Pro"
+msgstr ""
+
+#: includes/class-ssfs-guide.php:141
+msgid "Questions or problems? Ask on the support forum."
+msgstr ""
+
+#: includes/class-ssfs-guide.php:141
+msgid "Open support forum"
+msgstr ""
+
+#: includes/class-ssfs-guide.php:142
+msgid "Need help?"
+msgstr ""
+
+#: includes/class-ssfs-promo.php:34
+msgid "Other free Koddelta plugins for WooCommerce:"
+msgstr ""
+
+#: includes/class-ssfs-promo.php:35
+msgid "see them on WordPress.org"
+msgstr ""
+
+#: includes/class-ssfs-promo.php:36
+msgid "Hide this"
+msgstr ""
+
+#: includes/class-ssfs-promo.php:51
+msgid "You do not have permission to do this."
+msgstr ""
+
+#: includes/class-ssfs-settings.php:40 includes/class-ssfs-settings.php:41
+msgid "Square Sync"
+msgstr ""
+
+#: includes/class-ssfs-settings.php:182 includes/class-ssfs-settings.php:245
+#: includes/class-ssfs-health.php:277
+msgid "You are not allowed to do this."
+msgstr ""
+
+#. translators: %d: number of Square locations
+#: includes/class-ssfs-settings.php:235
+#, php-format
+msgid "Connected. %d location(s) found."
+msgstr ""
+
+#: includes/class-ssfs-settings.php:291
+msgid "Paste your Square access token and save"
+msgstr ""
+
+#: includes/class-ssfs-settings.php:292
+msgid "Choose the Square location"
+msgstr ""
+
+#: includes/class-ssfs-settings.php:293
+msgid "Run the first sync"
+msgstr ""
+
+#: includes/class-ssfs-settings.php:299
+msgid "Setup checklist"
+msgstr ""
+
+#: includes/class-ssfs-settings.php:308
+msgid "Available in Pro:"
+msgstr ""
+
+#: includes/class-ssfs-settings.php:309
+msgid "Instant sync when Square changes"
+msgstr ""
+
+#: includes/class-ssfs-settings.php:313 includes/class-ssfs-settings.php:462
+msgid "Pro features"
+msgstr ""
+
+#. translators: %s: error message
+#: includes/class-ssfs-settings.php:343
+#, php-format
+msgid "Instant sync could not be changed: %s"
+msgstr ""
+
+#: includes/class-ssfs-settings.php:346
+msgid "Settings saved."
+msgstr ""
+
+#: includes/class-ssfs-settings.php:360
+msgid "Environment"
+msgstr ""
+
+#: includes/class-ssfs-settings.php:363
+msgid "Production"
+msgstr ""
+
+#: includes/class-ssfs-settings.php:364
+msgid "Sandbox"
+msgstr ""
+
+#: includes/class-ssfs-settings.php:369
+msgid "Access token"
+msgstr ""
+
+#: includes/class-ssfs-settings.php:372
+msgid "Leave empty to keep the saved token."
+msgstr ""
+
+#: includes/class-ssfs-settings.php:374
+msgid "Test connection"
+msgstr ""
+
+#: includes/class-ssfs-settings.php:380
+msgid "Location"
+msgstr ""
+
+#: includes/class-ssfs-settings.php:383
+msgid "— Select —"
+msgstr ""
+
+#: includes/class-ssfs-settings.php:392
+msgid "Square connection"
+msgstr ""
+
+#: includes/class-ssfs-settings.php:397
+msgid "Category filter"
+msgstr ""
+
+#: includes/class-ssfs-settings.php:400
+msgid "Sync all categories"
+msgstr ""
+
+#: includes/class-ssfs-settings.php:401
+msgid "Only these categories"
+msgstr ""
+
+#: includes/class-ssfs-settings.php:402
+msgid "All except these categories"
+msgstr ""
+
+#: includes/class-ssfs-settings.php:405
+msgid "Square category names, separated by commas."
+msgstr ""
+
+#: includes/class-ssfs-settings.php:409
+msgid "Products"
+msgstr ""
+
+#: includes/class-ssfs-settings.php:411
+msgid "Create missing products"
+msgstr ""
+
+#: includes/class-ssfs-settings.php:412
+msgid "Only update matching products"
+msgstr ""
+
+#: includes/class-ssfs-settings.php:416
+msgid "Sync fields"
+msgstr ""
+
+#: includes/class-ssfs-settings.php:418
+msgid "Sync price"
+msgstr ""
+
+#: includes/class-ssfs-settings.php:419
+msgid "Sync images"
+msgstr ""
+
+#: includes/class-ssfs-settings.php:420
+msgid "Sync description"
+msgstr ""
+
+#: includes/class-ssfs-settings.php:421
+msgid "Remove product links to Square when the plugin is deleted (products are kept)"
+msgstr ""
+
+#: includes/class-ssfs-settings.php:426
+msgid "Sync options"
+msgstr ""
+
+#: includes/class-ssfs-settings.php:432
+msgid "Webhook signature key"
+msgstr ""
+
+#: includes/class-ssfs-settings.php:435
+msgid "Leave empty to keep the saved key."
+msgstr ""
+
+#: includes/class-ssfs-settings.php:439
+msgid "Instant sync"
+msgstr ""
+
+#: includes/class-ssfs-settings.php:442
+msgid "Turn on instant sync (Pro): Square notifies this site when stock or the catalog changes"
+msgstr ""
+
+#: includes/class-ssfs-settings.php:446
+msgid "Email alerts"
+msgstr ""
+
+#: includes/class-ssfs-settings.php:449
+msgid "Email me when sync fails twice in a row or a SKU conflict appears (Pro, at most one email a day)"
+msgstr ""
+
+#: includes/class-ssfs-settings.php:451
+msgid "Leave empty to use the site admin email."
+msgstr ""
+
+#: includes/class-ssfs-settings.php:455
+msgid "Woo to Square stock"
+msgstr ""
+
+#: includes/class-ssfs-settings.php:457
+msgid "Woo to Square stock (Pro): write WooCommerce stock changes to the selected location"
+msgstr ""
+
+#: includes/class-ssfs-settings.php:467
+msgid "Save changes"
+msgstr ""
+
+#: includes/class-ssfs-alerts__premium_only.php:63
+msgid "Square sync failed twice in a row"
+msgstr ""
+
+#. translators: %s: error code
+#: includes/class-ssfs-alerts__premium_only.php:65
+#, php-format
+msgid "The last two Square syncs stopped with an error (code: %s)."
+msgstr ""
+
+#: includes/class-ssfs-alerts__premium_only.php:82
+msgid "Square sync found a product conflict"
+msgstr ""
+
+#. translators: 1: product name, 2: conflict reason code
+#: includes/class-ssfs-alerts__premium_only.php:84
+#, php-format
+msgid "The product \"%1$s\" was skipped because of a conflict (%2$s)."
+msgstr ""
+
+#: includes/class-ssfs-alerts__premium_only.php:120
+msgid "Open the health screen for details:"
+msgstr ""
+
+#: includes/class-ssfs-alerts__premium_only.php:122
+msgid "You get at most one of these emails a day. Turn them off in the Square Sync settings."
+msgstr ""
+
+#: includes/class-ssfs-webhook__premium_only.php:99
+msgid "Square did not return a webhook subscription."
+msgstr ""
+
+#: includes/class-ssfs-push__premium_only.php:126
+msgid "Stock push skipped: choose a Square location in the settings."
+msgstr ""
+
+#: includes/class-ssfs-health.php:51
+msgid "The SKU belongs to more than one WooCommerce product."
+msgstr ""
+
+#: includes/class-ssfs-health.php:52
+msgid "Two Square variations share the same SKU."
+msgstr ""
+
+#: includes/class-ssfs-health.php:53
+msgid "The Square currency differs from the store currency."
+msgstr ""
+
+#: includes/class-ssfs-health.php:54
+msgid "The item uses variable pricing, so it has no fixed price."
+msgstr ""
+
+#: includes/class-ssfs-health.php:55
+msgid "The item has no price."
+msgstr ""
+
+#: includes/class-ssfs-health.php:56
+msgid "The item has no variations."
+msgstr ""
+
+#: includes/class-ssfs-health.php:57
+msgid "No matching WooCommerce product, and creating products is turned off."
+msgstr ""
+
+#: includes/class-ssfs-health.php:58
+msgid "The item was deleted in Square."
+msgstr ""
+
+#: includes/class-ssfs-health.php:59
+msgid "The item is excluded by the category filter."
+msgstr ""
+
+#: includes/class-ssfs-health.php:60
+msgid "The image could not be downloaded."
+msgstr ""
+
+#: includes/class-ssfs-health.php:61
+msgid "The linked WooCommerce product no longer exists."
+msgstr ""
+
+#: includes/class-ssfs-health.php:62
+msgid "An error occurred while saving the product."
+msgstr ""
+
+#: includes/class-ssfs-health.php:74
+msgid "Unknown reason"
+msgstr ""
+
+#: includes/class-ssfs-health.php:134
+msgid "Running"
+msgstr ""
+
+#: includes/class-ssfs-health.php:135 includes/class-ssfs-health.php:136
+#: includes/class-ssfs-health.php:137
+msgid "Succeeded"
+msgstr ""
+
+#: includes/class-ssfs-health.php:138 includes/class-ssfs-health.php:139
+msgid "Failed"
+msgstr ""
+
+#: includes/class-ssfs-health.php:142
+msgid "Unknown"
+msgstr ""
+
+#: includes/class-ssfs-health.php:178
+msgid "The scheduled sync has not run for over an hour. Check that WP-Cron or Action Scheduler is working."
+msgstr ""
+
+#: includes/class-ssfs-health.php:191
+msgid "Not run yet"
+msgstr ""
+
+#: includes/class-ssfs-health.php:191
+msgid "No sync has run yet."
+msgstr ""
+
+#: includes/class-ssfs-health.php:191
+msgid "Click Sync now."
+msgstr ""
+
+#: includes/class-ssfs-health.php:194
+msgid "Result"
+msgstr ""
+
+#: includes/class-ssfs-health.php:195
+msgid "Started"
+msgstr ""
+
+#: includes/class-ssfs-health.php:196
+msgid "Finished"
+msgstr ""
+
+#: includes/class-ssfs-health.php:197
+msgid "Duration"
+msgstr ""
+
+#: includes/class-ssfs-health.php:198
+msgid "Created"
+msgstr ""
+
+#: includes/class-ssfs-health.php:199
+msgid "Updated"
+msgstr ""
+
+#: includes/class-ssfs-health.php:200
+msgid "Unchanged"
+msgstr ""
+
+#: includes/class-ssfs-health.php:201
+msgid "Skipped"
+msgstr ""
+
+#: includes/class-ssfs-health.php:203
+msgid "Last error"
+msgstr ""
+
+#: includes/class-ssfs-health.php:208
+msgid "Last sync"
+msgstr ""
+
+#: includes/class-ssfs-health.php:213
+msgid "All matched"
+msgstr ""
+
+#: includes/class-ssfs-health.php:213
+msgid "No items were skipped."
+msgstr ""
+
+#: includes/class-ssfs-health.php:213
+msgid "No SKU conflicts. Everything is matched."
+msgstr ""
+
+#: includes/class-ssfs-health.php:216
+msgid "Product name"
+msgstr ""
+
+#: includes/class-ssfs-health.php:217
+msgid "Square ID"
+msgstr ""
+
+#: includes/class-ssfs-health.php:218
+msgid "Reason"
+msgstr ""
+
+#: includes/class-ssfs-health.php:230
+msgid "Skipped items"
+msgstr ""
+
+#: includes/class-ssfs-health.php:235
+msgid "OK"
+msgstr ""
+
+#: includes/class-ssfs-health.php:235
+msgid "No authorization or rate-limit errors recorded."
+msgstr ""
+
+#: includes/class-ssfs-health.php:244
+msgid "Recent 401 / 429 errors"
+msgstr ""
+
+#: includes/class-ssfs-health.php:250
+msgid "The log is empty."
+msgstr ""
+
+#: includes/class-ssfs-health.php:250
+msgid "Nothing has run yet. Click Sync now."
+msgstr ""
+
+#: includes/class-ssfs-health.php:253
+msgid "Time"
+msgstr ""
+
+#: includes/class-ssfs-health.php:254
+msgid "Level"
+msgstr ""
+
+#: includes/class-ssfs-health.php:255
+msgid "Message"
+msgstr ""
+
+#: includes/class-ssfs-health.php:267
+msgid "Log"
+msgstr ""
+
+#: includes/class-ssfs-health.php:301
+msgid "Square"
+msgstr ""
+
+#: includes/class-ssfs-health.php:316
+msgid "Linked"
+msgstr ""
+
+#: includes/class-ssfs-health.php:316
+msgid "Not linked"
+msgstr ""
